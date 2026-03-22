@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박영민 - 프로필</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* 기본 스타일 설정 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        /* 헤더 (이름 및 핵심 소개) */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            background: #ffffff;
+            padding: 50px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        header h2 {
+            font-size: 1.2rem;
+            color: #0066cc;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        header p {
+            color: #555;
+            font-size: 1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        /* 각 섹션 공통 스타일 */
+        section {
+            background: #ffffff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        section h3 {
+            font-size: 1.5rem;
+            color: #1a1a1a;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        /* 경력 섹션 */
+        .experience-item {
+            margin-bottom: 20px;
+        }
+        .experience-item:last-child {
+            margin-bottom: 0;
+        }
+        .experience-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #2c3e50;
+        }
+        .experience-period {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-bottom: 5px;
+        }
+        .experience-desc {
+            color: #444;
+        }
+        /* 기술 및 취미 태그 스타일 */
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .tag {
+            background: #eef2f5;
+            color: #0066cc;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .hobby-tag {
+            background: #fdf2e9;
+            color: #e67e22;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        /* 푸터 */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>박영민</h1>
+            <h2>비즈니스 & 데이터 분석가</h2>
+            <p>데이터 분석과 재무/회계에 대한 깊은 관심을 바탕으로, 숫자의 이면을 읽고 비즈니스의 최적의 의사결정을 지원합니다.</p>
+        </header>
+
+        <section>
+            <h3>경력 (Experience)</h3>
+            
+            <div class="experience-item">
+                <div class="experience-title">SSG.COM 경영관리팀</div>
+                <div class="experience-period">2024 ~ 2026</div>
+                <div class="experience-desc">경영계획 수립 및 손익 관리 (P&L 관리, 재무 인사이트 도출)</div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="experience-title">SSG.COM 라스트마일팀</div>
+                <div class="experience-period">2020 ~ 2024</div>
+                <div class="experience-desc">배송 운영 및 네트워크 기획 (물류 데이터 기반 운영 효율화)</div>
+            </div>
+        </section>
+
+        <section>
+            <h3>기술 및 관심 역량 (Skills & Interests)</h3>
+            <div class="tag-container">
+                <div class="tag">Python</div>
+                <div class="tag">SQL</div>
+                <div class="tag">데이터 분석</div>
+                <div class="tag">재무/회계</div>
+                <div class="tag">경영 계획</div>
+            </div>
+        </section>
+
+        <section>
+            <h3>취미 (Hobbies)</h3>
+            <div class="tag-container">
+                <div class="hobby-tag">러닝 (고양시 일대 달리기)</div>
+                <div class="hobby-tag">테니스</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 박영민. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
